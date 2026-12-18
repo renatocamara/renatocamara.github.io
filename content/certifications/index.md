@@ -240,7 +240,9 @@ As a Senior Azure Technical Trainer, I delivered classes **daily** — from July
 
 ## Oracle certifications
 
-{{< badge >}}6x Oracle Cloud Certified{{< /badge >}}
+These previously earned certifications are retained as part of my professional history.
+
+{{< badge >}}6 Oracle Cloud certifications earned{{< /badge >}}
 
 <div class="cert-grid">
 
@@ -318,8 +320,28 @@ As a Senior Azure Technical Trainer, I delivered classes **daily** — from July
 
 ## Other recognitions
 
-- **Microsoft SkillUp AI** — Nov 2023 · [Verify ↗](https://www.credly.com/badges/196939fa-8f08-4fc9-99bf-4d87ce29cbf7)
-- **OpenHack: Containers** — Feb 2022 · [Verify ↗](https://www.credly.com/badges/345eff09-0488-4dcd-a4d7-4c02af0be197)
+<div class="cert-grid">
+
+<div class="cert-card">
+  <img src="/images/certifications/microsoft-skillup-ai.png" alt="Microsoft SkillUp AI badge" width="90" height="90" loading="lazy">
+  <div class="cert-info">
+    <span class="cert-name">Microsoft SkillUp AI</span>
+    <span class="cert-meta">Issued Nov 2023 · The Microsoft Garage</span>
+    <a href="https://www.credly.com/badges/196939fa-8f08-4fc9-99bf-4d87ce29cbf7" target="_blank" rel="noopener noreferrer">Verify credential ↗</a>
+  </div>
+</div>
+
+<div class="cert-card">
+  <img src="/images/certifications/openhack-containers.png" alt="OpenHack: Containers badge" width="90" height="90" loading="lazy">
+  <div class="cert-info">
+    <span class="cert-name">OpenHack: Containers</span>
+    <span class="cert-meta">Issued Feb 2022 · Microsoft OpenHack</span>
+    <a href="https://www.credly.com/badges/345eff09-0488-4dcd-a4d7-4c02af0be197" target="_blank" rel="noopener noreferrer">Verify credential ↗</a>
+  </div>
+</div>
+
+</div>
+
 - **Microsoft Global Hackathon 2021** — Sep 2021 · [Verify ↗](https://www.credly.com/badges/7d3d7876-5342-4ad7-8bcf-3a988977d8c8)
 - **Microsoft Accessibility in Action** — Apr 2021 · [Verify ↗](https://www.credly.com/badges/990db029-f647-43aa-a7ea-d52dd3d0e5cd)
 
