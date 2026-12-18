@@ -223,15 +223,6 @@ As a Senior Azure Technical Trainer, I delivered classes **daily** — from July
   </div>
 </div>
 
-<div class="cert-card">
-  <img src="https://images.credly.com/size/340x340/images/8aec6ab1-d349-4f0c-8e08-79a5dbe79362/image.png" alt="50 Classes Delivered badge" loading="lazy">
-  <div class="cert-info">
-    <span class="cert-name">Instructor Recognition — 50 Classes Delivered</span>
-    <span class="cert-meta">Issued Sep 2024 · Skillable</span>
-    <a href="https://www.credly.com/badges/7f4d4d61-e48e-447d-94d4-b89af65ca17e" target="_blank">Verify credential ↗</a>
-  </div>
-</div>
-
 </div>
 
 **Students reached:** [25](https://www.credly.com/badges/bda64492-6529-44dd-b327-713eebfbf497) → [50](https://www.credly.com/badges/74dc8ddd-5e00-4522-9bd5-143096078633) → [75](https://www.credly.com/badges/bb10a495-fba6-4143-a1d4-005a279e9387) → [100](https://www.credly.com/badges/135503e8-87cc-44aa-bcf9-fd67be2ebbe5) → [250](https://www.credly.com/badges/1885e9b3-498d-41db-a452-106625086540) → [500](https://www.credly.com/badges/6cf5027f-3909-4cad-9824-a4db26c4ac10) → [750](https://www.credly.com/badges/6321208c-51a1-49af-8d8f-c366ec688cda) → [1,000](https://www.credly.com/badges/a1b284fe-e2e8-43fe-b007-cfe4a3383f4c) → [**2,000**](https://www.credly.com/badges/2a577e07-b2f9-4e99-8a5c-a665d3908df7)
