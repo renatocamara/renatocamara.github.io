@@ -121,6 +121,21 @@ showTableOfContents: true
 
 </div>
 
+### Artificial Intelligence
+
+<div class="cert-grid">
+
+<div class="cert-card">
+  <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/ai-business-professional.svg" alt="Microsoft Certified: AI Business Professional badge" loading="lazy">
+  <div class="cert-info">
+    <span class="cert-name">Microsoft Certified: AI Business Professional</span>
+    <span class="cert-meta">2026 · Microsoft</span>
+    <a href="https://learn.microsoft.com/en-us/users/renatocamara/transcript" target="_blank" rel="noopener noreferrer">Microsoft Learn transcript ↗</a>
+  </div>
+</div>
+
+</div>
+
 ### Microsoft Applied Skills
 
 <div class="cert-grid">
@@ -280,6 +295,22 @@ As a Senior Azure Technical Trainer, I delivered classes **daily** — from July
     <span class="cert-name">Oracle Cloud Infrastructure Classic 2018 Certified Associate Architect</span>
     <span class="cert-meta">Issued Aug 2017</span>
     <a href="https://www.credly.com/badges/cdb2be39-f741-47e8-846b-d43e9488d334" target="_blank">Verify credential ↗</a>
+  </div>
+</div>
+
+</div>
+
+## Awards & Recognition
+
+<div class="cert-grid">
+
+<div class="cert-card">
+  <img src="/images/certifications/fy27-q1-vas-contributor.png" alt="FY27 Q1 Value Acceleration Services Contributor badge" loading="lazy">
+  <div class="cert-info">
+    <span class="cert-name">FY27 Q1 Value Acceleration Services Contributor Badge</span>
+    <span class="cert-meta">2026 · Microsoft</span>
+    <a href="https://www.credly.com/badges/2a728211-f410-4264-985b-28555d16d5b6" target="_blank" rel="noopener noreferrer">Verify credential ↗</a>
+    <a href="https://www.linkedin.com/feed/update/urn:li:activity:7539454244559560706/" target="_blank" rel="noopener noreferrer">Announcement ↗</a>
   </div>
 </div>
 
